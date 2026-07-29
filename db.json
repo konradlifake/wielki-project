@@ -1,0 +1,89 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "phone": "9876543210",
+      "age": 21,
+      "department": "Computer Science",
+      "year": 3,
+      "gpa": 3.82,
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Emma Wilson",
+      "email": "emma@gmail.com",
+      "phone": "9876501234",
+      "age": 20,
+      "department": "Electrical Engineering",
+      "year": 2,
+      "gpa": 3.45,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Liam Brown",
+      "email": "liam@gmail.com",
+      "phone": "9876512345",
+      "age": 22,
+      "department": "Mechanical Engineering",
+      "year": 4,
+      "gpa": 2.95,
+      "status": "Inactive"
+    },
+    {
+      "id": 4,
+      "name": "Olivia Davis",
+      "email": "olivia@gmail.com",
+      "phone": "9876523456",
+      "age": 19,
+      "department": "Computer Science",
+      "year": 1,
+      "gpa": 3.91,
+      "status": "Inactive"
+    },
+    {
+      "id": 5,
+      "name": "Noah Miller",
+      "email": "noah@gmail.com",
+      "phone": "9876534567",
+      "age": 23,
+      "department": "Business Administration",
+      "year": 4,
+      "gpa": 3.1,
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Ava Garcia",
+      "email": "ava@gmail.com",
+      "phone": "9876545678",
+      "age": 21,
+      "department": "Electrical Engineering",
+      "year": 3,
+      "gpa": 3.6,
+      "status": "Inactive"
+    },
+    {
+      "name": "Maksim",
+      "email": "sosi@gmail.com",
+      "phone": "1234567891",
+      "age": 17,
+      "department": "Computer Science",
+      "year": 3,
+      "gpa": 4,
+      "status": "Active",
+      "id": 7
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@school.com",
+      "password": "admin123"
+    }
+  ]
+}
