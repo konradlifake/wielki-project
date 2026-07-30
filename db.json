@@ -2,7 +2,7 @@
   "students": [
     {
       "id": 1,
-      "name": "John Doe",
+      "name": "Arifull",
       "email": "john@gmail.com",
       "phone": "9876543210",
       "age": 21,
@@ -82,7 +82,7 @@
     {
       "id": 1,
       "name": "Admin User",
-      "email": "admin@school.com",
+      "email": "admin@epic.com",
       "password": "admin123"
     }
   ]

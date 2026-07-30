@@ -36,6 +36,26 @@ export function validateStudent(values) {
   return errors;
 }
 
+export function validateProfile(values) {
+  const errors = {};
+
+  if (!values.name || !values.name.trim()) {
+    errors.name = "Name is required";
+  }
+
+  if (!values.email || !values.email.trim()) {
+    errors.email = "Email is required";
+  } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) {
+    errors.email = "Email format is invalid";
+  }
+
+  if (values.password && values.password.trim() && values.password.length < 6) {
+    errors.password = "Password must be at least 6 characters";
+  }
+
+  return errors;
+}
+
 export function validateLogin(values) {
   const errors = {};
 

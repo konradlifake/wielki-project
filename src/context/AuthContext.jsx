@@ -38,8 +38,22 @@ export function AuthProvider({ children }) {
     localStorage.removeItem(AUTH_STORAGE_KEY);
   }
 
+  async function updateUser(updatedFields) {
+    if (!user) return false;
+
+    const response = await api.put(`/users/${user.id}`, {
+      ...user,
+      ...updatedFields,
+    });
+
+    const updatedUser = response.data;
+    setUser(updatedUser);
+    localStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify(updatedUser));
+    return updatedUser;
+  }
+
   return (
-    <AuthContext.Provider value={{ user, login, logout, error }}>
+    <AuthContext.Provider value={{ user, login, logout, updateUser, error }}>
       {children}
     </AuthContext.Provider>
   );

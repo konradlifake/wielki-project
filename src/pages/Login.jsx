@@ -60,7 +60,7 @@ export default function Login() {
             {submitting ? "Logging in..." : "Login"}
           </button>
         </form>
-        
+        <p className="login-hint">Demo: admin@school.com / admin123</p>
       </div>
     </div>
   );
